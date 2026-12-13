@@ -8,9 +8,9 @@ Enterprise Financial Systems · Banking Solutions · Full-Stack Development</p>
 
 <!-- TODO: replace the LinkedIn, portfolio and email placeholders -->
 <a href="https://github.com/TishanGamage"><img src="https://img.shields.io/badge/GITHUB-11151D?style=for-the-badge" alt="GitHub profile"/></a>
-<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge" alt="LinkedIn profile"/></a>
+<a href="https://www.linkedin.com/in/tishan-d-18a276123"><img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge" alt="LinkedIn profile"/></a>
 <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge" alt="Portfolio website"/></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/EMAIL-11151D?style=for-the-badge" alt="Send an email"/></a>
+<a href="mailto:tishandhanuja.github@gmail.com"><img src="https://img.shields.io/badge/EMAIL-11151D?style=for-the-badge" alt="Send an email"/></a>
 
 </div>
 
