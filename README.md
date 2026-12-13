@@ -2,15 +2,11 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Tishan Gamage, Full-Stack Software Engineer, FinTech."/>
 
-<p><b>Associate Software Engineer @ LOLC Technologies</b><br/>
-Full-Stack Software Engineer | FinTech<br/>
-Enterprise Financial Systems · Banking Solutions · Full-Stack Development</p>
+<img src="./assets/intro.svg" width="100%" alt="Associate Software Engineer @ LOLC Technologies. Full-Stack Software Engineer | FinTech. Enterprise Financial Systems, Banking Solutions, Full-Stack Development."/>
 
-<!-- TODO: replace the LinkedIn, portfolio and email placeholders -->
-<a href="https://github.com/TishanGamage"><img src="https://img.shields.io/badge/GITHUB-11151D?style=for-the-badge" alt="GitHub profile"/></a>
-<a href="https://www.linkedin.com/in/tishan-d-18a276123"><img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge" alt="LinkedIn profile"/></a>
-<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge" alt="Portfolio website"/></a>
-<a href="mailto:tishandhanuja.github@gmail.com"><img src="https://img.shields.io/badge/EMAIL-11151D?style=for-the-badge" alt="Send an email"/></a>
+<a href="https://github.com/TishanGamage"><img src="./assets/link-github.svg" height="44" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/tishan-d-18a276123"><img src="./assets/link-linkedin.svg" height="44" alt="LinkedIn profile"/></a>
+<a href="mailto:tishandhanuja.github@gmail.com"><img src="./assets/link-gmail.svg" height="44" alt="Send me an email"/></a>
 
 </div>
 
@@ -72,10 +68,9 @@ Enterprise Financial Systems · Banking Solutions · Full-Stack Development</p>
 <img src="https://komarev.com/ghpvc/?username=TishanGamage&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile visitor count"/>
 
 <p>
-<a href="https://github.com/TishanGamage">GitHub</a> &nbsp;|&nbsp;
-<a href="https://www.linkedin.com/in/your-linkedin">LinkedIn</a> &nbsp;|&nbsp;
-<a href="https://your-portfolio.com">Portfolio</a> &nbsp;|&nbsp;
-<a href="mailto:your.email@example.com">Email</a>
+<a href="https://github.com/TishanGamage"><img src="./assets/link-github.svg" height="36" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/tishan-d-18a276123"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn profile"/></a>
+<a href="mailto:tishandhanuja.github@gmail.com"><img src="./assets/link-gmail.svg" height="36" alt="Send me an email"/></a>
 </p>
 
 </div>
