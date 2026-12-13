@@ -1,129 +1,127 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080A0F,50:111827,100:164E63&height=230&section=header&text=TISHAN%20GAMAGE&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20SPECIALIST&descAlignY=57&descSize=16&descColor=00E5FF](https://capsule-render.vercel.app/api?type=waving\&color=0:080A0F,50:111827,100:164E63\&height=230\&section=header\&text=TISHAN%20GAMAGE\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=36\&animation=fadeIn\&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20SPECIALIST\&descAlignY=57\&descSize=16\&descColor=00E5FF)" width="100%" alt="Tishan Gamage esports-inspired banner"/>
+<img src="./assets/hero.svg" width="100%" alt="Tishan Gamage, Software Engineer. Gamer mindset. Engineer precision. Built to create."/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=ENGINEER+BY+DAY.+COMPETITIVE+MINDSET+ALWAYS.;Building+Scalable+Backend+Systems;Spring+Boot+%7C+Microservices+%7C+System+Design;Turning+Complex+Problems+Into+Clean+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=ENGINEER+BY+DAY.+COMPETITIVE+MINDSET+ALWAYS.;Building+Scalable+Backend+Systems;Spring+Boot+%7C+Microservices+%7C+System+Design;Turning+Complex+Problems+Into+Clean+Solutions)" alt="Animated developer tagline"/>
+<p><b>Backend-focused full stack engineer building systems designed to scale.</b></p>
 
-\<br/>
+<!-- TODO: replace the LinkedIn, portfolio and email placeholders -->
+<a href="https://github.com/TishanGamage"><img src="https://img.shields.io/badge/GITHUB-11151D?style=for-the-badge" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LINKEDIN-00E5FF?style=for-the-badge" alt="LinkedIn profile"/></a>
+<a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge" alt="Portfolio website"/></a>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/EMAIL-11151D?style=for-the-badge" alt="Send an email"/></a>
 
-\<a href="[https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/your-linkedin)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-0B0F16?style=for-the-badge&logo=linkedin&logoColor=00E5FF](https://img.shields.io/badge/LINKEDIN-0B0F16?style=for-the-badge\&logo=linkedin\&logoColor=00E5FF)"/>
-\</a>
-\<a href="mailto\:your.email\@example.com">
-\<img src="[https://img.shields.io/badge/EMAIL-0B0F16?style=for-the-badge&logo=gmail&logoColor=8B5CF6](https://img.shields.io/badge/EMAIL-0B0F16?style=for-the-badge\&logo=gmail\&logoColor=8B5CF6)"/>
-\</a>
-\<a href="[https://your-portfolio.com](https://your-portfolio.com)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-0B0F16?style=for-the-badge&logo=vercel&logoColor=00E5FF](https://img.shields.io/badge/PORTFOLIO-0B0F16?style=for-the-badge\&logo=vercel\&logoColor=00E5FF)"/>
-\</a>
-\<a href="[https://github.com/TishanGamage](https://github.com/TishanGamage)">
-\<img src="[https://img.shields.io/badge/GITHUB-0B0F16?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-0B0F16?style=for-the-badge\&logo=github\&logoColor=FFFFFF)"/>
-\</a>
+</div>
 
-\</div>
+<br/>
 
----
+<img src="./assets/profile.svg" width="100%" alt="Player profile"/>
 
-## ◈ PLAYER PROFILE / 001
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><sub>PLAYER</sub><br/><b>Tishan Gamage</b></td>
+<td width="50%" valign="top"><sub>CURRENT ROLE</sub><br/><b>Associate Software Engineer @ LOLC Technologies</b></td>
+</tr>
+<tr>
+<td valign="top"><sub>MAIN LANGUAGES</sub><br/><code>Java</code> <code>TypeScript</code> <code>JavaScript</code></td>
+<td valign="top"><sub>SPECIALIZATION</sub><br/><b>Backend engineering, Spring Boot microservices</b></td>
+</tr>
+<tr>
+<td valign="top"><sub>CURRENT FOCUS</sub><br/><b>System design and cloud-native development</b></td>
+<td valign="top"><sub>LOCATION</sub><br/><b>Sri Lanka</b></td>
+</tr>
+</table>
 
-```yaml
-IDENTITY:
-  Name: Tishan Gamage
-  Role: Associate Software Engineer
-  Organization: LOLC Technologies
-  Location: Sri Lanka
+<br/>
 
-SPECIALIZATION:
-  Primary: Backend Engineering
-  Secondary: Full Stack Development
-  Focus: Microservices & System Design
+<img src="./assets/loadout.svg" width="100%" alt="Technical arsenal"/>
 
-CURRENT OBJECTIVE:
-  Building scalable, reliable and production-ready
-  software systems.
-```
+<div align="center">
 
-> I build software with an engineering-first mindset — focusing on clean architecture, maintainability, performance, and solving real-world problems.
+<p><sub><b>PROGRAMMING LANGUAGES</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=java,ts,js&theme=dark" height="44" alt="Java, TypeScript, JavaScript"/></p>
 
----
+<p><sub><b>BACKEND DEVELOPMENT</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="44" alt="Spring, Node.js, Express"/></p>
 
-## ◈ TECH ARSENAL / 002
+<p><sub><b>FRONTEND DEVELOPMENT</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" height="44" alt="React"/></p>
 
-\<details open> \<summary>\<b>01 — LANGUAGES & FRAMEWORKS\</b>\</summary> \<br/> \<div align="center"> \<img src="[https://skillicons.dev/icons?i=java,spring,nodejs,express,react,typescript,javascript&theme=dark](https://skillicons.dev/icons?i=java,spring,nodejs,express,react,typescript,javascript\&theme=dark)" alt="Languages and frameworks"/> \</div> \</details>
+<p><sub><b>DATABASES</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&theme=dark" height="44" alt="MySQL, PostgreSQL, MongoDB, Redis"/></p>
 
-\<details open> \<summary>\<b>02 — DATABASES & INFRASTRUCTURE\</b>\</summary> \<br/> \<div align="center"> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,kubernetes,aws&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,kubernetes,aws\&theme=dark)" alt="Databases and infrastructure"/> \</div> \</details>
+<p><sub><b>FRAMEWORKS &amp; TOOLS</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,jenkins,postman&theme=dark" height="44" alt="Docker, Kubernetes, AWS, GitHub Actions, Jenkins, Postman"/></p>
 
-\<details open> \<summary>\<b>03 — TOOLS & DEVELOPMENT ENVIRONMENT\</b>\</summary> \<br/> \<div align="center"> \<img src="[https://skillicons.dev/icons?i=git,github,githubactions,jenkins,postman,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,githubactions,jenkins,postman,vscode,linux\&theme=dark)" alt="Development tools"/> \</div> \</details>
+<p><sub><b>DEVELOPMENT ENVIRONMENT</b></sub><br/>
+<img src="https://skillicons.dev/icons?i=vscode,linux,git,github&theme=dark" height="44" alt="VS Code, Linux, Git, GitHub"/></p>
 
----
+</div>
 
-## ◈ PERFORMANCE DASHBOARD / 003
+<br/>
 
-\<div align="center">
+<img src="./assets/stats.svg" width="100%" alt="Performance dashboard"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=TishanGamage&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=8B5CF6&text_color=C9D1D9&bg_color=080A0F&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=TishanGamage\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00E5FF\&icon_color=8B5CF6\&text_color=C9D1D9\&bg_color=080A0F\&count_private=true\&include_all_commits=true)" width="49%" alt="GitHub statistics"/>
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TishanGamage&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9&bg_color=080A0F](https://github-readme-stats.vercel.app/api/top-langs/?username=TishanGamage\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9\&bg_color=080A0F)" width="40%" alt="Most used languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=TishanGamage&show_icons=true&include_all_commits=true&hide_border=true&bg_color=11151D&title_color=00E5FF&text_color=929BAA&icon_color=8B5CF6&ring_color=00E5FF" width="57%" alt="GitHub contribution statistics and total commits"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TishanGamage&layout=compact&langs_count=8&hide_border=true&bg_color=11151D&title_color=00E5FF&text_color=929BAA" width="40%" alt="Most used languages"/>
 
-\<br/>
+<img src="https://streak-stats.demolab.com?user=TishanGamage&hide_border=true&background=11151D&ring=00E5FF&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=929BAA&dates=929BAA&stroke=8B5CF6" width="98%" alt="GitHub contribution streak"/>
 
-\<img src="[https://streak-stats.demolab.com?user=TishanGamage&theme=dark&hide_border=true&background=080A0F&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=929BAA](https://streak-stats.demolab.com?user=TishanGamage\&theme=dark\&hide_border=true\&background=080A0F\&ring=00E5FF\&fire=8B5CF6\&currStreakLabel=00E5FF\&sideLabels=C9D1D9\&dates=929BAA)" width="65%" alt="GitHub contribution streak"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=TishanGamage&bg_color=11151D&color=929BAA&line=00E5FF&point=FFFFFF&area=true&area_color=8B5CF6&title_color=FFFFFF&hide_border=true" width="98%" alt="GitHub contribution graph"/>
 
-\<br/>\<br/>
+</div>
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=TishanGamage&bg_color=080A0F&color=C9D1D9&line=00E5FF&point=8B5CF6&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=TishanGamage\&bg_color=080A0F\&color=C9D1D9\&line=00E5FF\&point=8B5CF6\&area=true\&hide_border=true)" width="100%" alt="GitHub contribution activity"/>
+<br/>
 
-\</div>
+<img src="./assets/projects.svg" width="100%" alt="Featured projects"/>
 
----
+<!-- TODO: fill in both projects. Optional stack icons:
+<img src="https://skillicons.dev/icons?i=java,spring,postgres" height="32" alt="Java, Spring, PostgreSQL"/> -->
 
-## ◈ ACTIVE MISSIONS / 004
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<sub>PROJECT 01</sub>
+<h3>[Project name]</h3>
+<p>[One or two lines: the problem it solves and what you built.]</p>
+<p><code>[Tech]</code> <code>[Tech]</code> <code>[Tech]</code></p>
+<a href="https://github.com/TishanGamage/REPO_NAME_1"><b>View repository</b></a>
+</td>
+<td width="50%" valign="top">
+<sub>PROJECT 02</sub>
+<h3>[Project name]</h3>
+<p>[One or two lines: the problem it solves and what you built.]</p>
+<p><code>[Tech]</code> <code>[Tech]</code> <code>[Tech]</code></p>
+<a href="https://github.com/TishanGamage/REPO_NAME_2"><b>View repository</b></a>
+</td>
+</tr>
+</table>
 
-|  Status  | Mission             | Objective                                  |
-| :------: | ------------------- | ------------------------------------------ |
-| `ACTIVE` | Backend Engineering | Building scalable Spring Boot applications |
-| `ACTIVE` | Microservices       | Designing maintainable distributed systems |
-| `ACTIVE` | Cloud & DevOps      | Exploring Docker, Kubernetes and AWS       |
-| `ACTIVE` | System Design       | Understanding distributed architectures    |
-| `ACTIVE` | CI/CD               | Improving automated development workflows  |
+<br/>
 
----
+<img src="./assets/objectives.svg" width="100%" alt="Current objectives"/>
 
-## ◈ DEPLOYED PROJECTS / 005
+| Mission | Objective | Status |
+| :-- | :-- | :-- |
+| **SCALE** | Build scalable backend services with Spring Boot | `ACTIVE` |
+| **DEPLOY** | Deepen Docker, Kubernetes and AWS skills | `ACTIVE` |
+| **ARCHITECT** | Study system design and distributed patterns | `ACTIVE` |
+| **AUTOMATE** | Ship through reliable CI/CD pipelines | `ACTIVE` |
 
-\<div align="center">
+<br/>
 
-\<a href="[https://github.com/TishanGamage/REPO_NAME_1](https://github.com/TishanGamage/REPO_NAME_1)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=TishanGamage&repo=REPO_NAME_1&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9&bg_color=080A0F](https://github-readme-stats.vercel.app/api/pin/?username=TishanGamage\&repo=REPO_NAME_1\&theme=transparent\&hide_border=true\&title_color=00E5FF\&text_color=C9D1D9\&bg_color=080A0F)" width="48%" alt="Featured project one"/>
-\</a>
+<div align="center">
 
-\<a href="[https://github.com/TishanGamage/REPO_NAME_2](https://github.com/TishanGamage/REPO_NAME_2)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=TishanGamage&repo=REPO_NAME_2&theme=transparent&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&bg_color=080A0F](https://github-readme-stats.vercel.app/api/pin/?username=TishanGamage\&repo=REPO_NAME_2\&theme=transparent\&hide_border=true\&title_color=8B5CF6\&text_color=C9D1D9\&bg_color=080A0F)" width="48%" alt="Featured project two"/>
-\</a>
+<img src="./assets/footer.svg" width="100%" alt="GG. Thanks for visiting. Keep building."/>
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=TishanGamage&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile visitor count"/>
 
----
+<p>
+<a href="https://github.com/TishanGamage">GitHub</a> &nbsp;|&nbsp;
+<a href="https://www.linkedin.com/in/your-linkedin">LinkedIn</a> &nbsp;|&nbsp;
+<a href="https://your-portfolio.com">Portfolio</a> &nbsp;|&nbsp;
+<a href="mailto:your.email@example.com">Email</a>
+</p>
 
-## ◈ CONNECTION STATUS / 006
-
-\<div align="center">
-
-\<a href="[https://github.com/TishanGamage](https://github.com/TishanGamage)">
-\<img src="[https://komarev.com/ghpvc/?username=TishanGamage&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge](https://komarev.com/ghpvc/?username=TishanGamage\&label=PROFILE+VIEWS\&color=00E5FF\&style=for-the-badge)" alt="Profile views"/>
-\</a>
-\<a href="[https://github.com/TishanGamage?tab=followers](https://github.com/TishanGamage?tab=followers)">
-\<img src="[https://img.shields.io/github/followers/TishanGamage?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&labelColor=080A0F](https://img.shields.io/github/followers/TishanGamage?label=FOLLOWERS\&style=for-the-badge\&color=8B5CF6\&labelColor=080A0F)" alt="GitHub followers"/>
-\</a>
-\<a href="[https://github.com/TishanGamage?tab=repositories](https://github.com/TishanGamage?tab=repositories)">
-\<img src="[https://img.shields.io/github/stars/TishanGamage?label=STARS&style=for-the-badge&color=00E5FF&labelColor=080A0F](https://img.shields.io/github/stars/TishanGamage?label=STARS\&style=for-the-badge\&color=00E5FF\&labelColor=080A0F)" alt="GitHub stars"/>
-\</a>
-
-\<br/>\<br/>
-
-**ENGINEER BY DAY. COMPETITIVE MINDSET ALWAYS.**
-
-\<sub>Designed with precision. Built with purpose. Always evolving.\</sub>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080A0F,50:111827,100:164E63&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080A0F,50:111827,100:164E63\&height=120\&section=footer)" width="100%" alt="Esports-inspired footer"/>
-
-\</div>
+</div>
