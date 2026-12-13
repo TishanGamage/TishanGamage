@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Tishan Gamage, Software Engineer."/>
+<img src="./assets/hero.svg" width="100%" alt="Tishan Gamage, Full-Stack Software Engineer, FinTech."/>
 
-<p><b>Backend-focused full stack engineer building systems designed to scale.</b></p>
+<p><b>Associate Software Engineer @ LOLC Technologies</b><br/>
+Full-Stack Software Engineer | FinTech<br/>
+Enterprise Financial Systems · Banking Solutions · Full-Stack Development</p>
 
 <!-- TODO: replace the LinkedIn, portfolio and email placeholders -->
 <a href="https://github.com/TishanGamage"><img src="https://img.shields.io/badge/GITHUB-11151D?style=for-the-badge" alt="GitHub profile"/></a>
@@ -23,7 +25,7 @@
 </tr>
 <tr>
 <td valign="top"><sub>MAIN LANGUAGES</sub><br/><code>Java</code> <code>SQL</code> <code>JavaScript</code> <code>TypeScript</code></td>
-<td valign="top"><sub>SPECIALIZATION</sub><br/><b>Backend engineering with Spring Boot and REST APIs</b></td>
+<td valign="top"><sub>SPECIALIZATION</sub><br/><b>Enterprise financial systems, banking solutions, full-stack development</b></td>
 </tr>
 <tr>
 <td valign="top"><sub>CURRENT FOCUS</sub><br/><b>System design and cloud-native development</b></td>
