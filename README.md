@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Tishan Gamage, Software Engineer. Gamer mindset. Engineer precision. Built to create."/>
+<img src="./assets/hero.svg" width="100%" alt="Tishan Gamage, Software Engineer."/>
 
 <p><b>Backend-focused full stack engineer building systems designed to scale.</b></p>
 
@@ -22,8 +22,8 @@
 <td width="50%" valign="top"><sub>CURRENT ROLE</sub><br/><b>Associate Software Engineer @ LOLC Technologies</b></td>
 </tr>
 <tr>
-<td valign="top"><sub>MAIN LANGUAGES</sub><br/><code>Java</code> <code>TypeScript</code> <code>JavaScript</code></td>
-<td valign="top"><sub>SPECIALIZATION</sub><br/><b>Backend engineering, Spring Boot microservices</b></td>
+<td valign="top"><sub>MAIN LANGUAGES</sub><br/><code>Java</code> <code>SQL</code> <code>JavaScript</code> <code>TypeScript</code></td>
+<td valign="top"><sub>SPECIALIZATION</sub><br/><b>Backend engineering with Spring Boot and REST APIs</b></td>
 </tr>
 <tr>
 <td valign="top"><sub>CURRENT FOCUS</sub><br/><b>System design and cloud-native development</b></td>
@@ -36,26 +36,26 @@
 <img src="./assets/loadout.svg" width="100%" alt="Technical arsenal"/>
 
 <div align="center">
-
-<p><sub><b>PROGRAMMING LANGUAGES</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=java,ts,js&theme=dark" height="44" alt="Java, TypeScript, JavaScript"/></p>
-
-<p><sub><b>BACKEND DEVELOPMENT</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" height="44" alt="Spring, Node.js, Express"/></p>
-
-<p><sub><b>FRONTEND DEVELOPMENT</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=react&theme=dark" height="44" alt="React"/></p>
-
-<p><sub><b>DATABASES</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&theme=dark" height="44" alt="MySQL, PostgreSQL, MongoDB, Redis"/></p>
-
-<p><sub><b>FRAMEWORKS &amp; TOOLS</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,jenkins,postman&theme=dark" height="44" alt="Docker, Kubernetes, AWS, GitHub Actions, Jenkins, Postman"/></p>
-
-<p><sub><b>DEVELOPMENT ENVIRONMENT</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=vscode,linux,git,github&theme=dark" height="44" alt="VS Code, Linux, Git, GitHub"/></p>
-
+<img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,maven,postman,git&theme=dark" height="44" alt="Java, Spring, JavaScript, TypeScript, React, Maven, Postman, Git"/>
 </div>
+
+| Slot | Loadout |
+| :-- | :-- |
+| **Languages** | `Java` `SQL` `JavaScript` `TypeScript` |
+| **Backend** | `Spring Boot` `Spring Framework` `REST APIs` |
+| **Frontend** | `React` `TypeScript` |
+| **Databases** | `Oracle Database` |
+| **ORM / Query** | `QueryDSL` |
+| **Build tools** | `Maven` |
+| **Testing** | `JUnit 4` `Spring Test` `MockMvc` |
+| **Database migration** | `Liquibase` |
+| **Reporting** | `JasperReports` |
+| **Business rules** | `Drools / KIE` |
+| **HTTP integration** | `RestTemplate` |
+| **Connection pooling** | `HikariCP` |
+| **Code quality** | `SonarQube` |
+| **API testing** | `Postman` |
+| **Version control** | `Git` |
 
 <br/>
 
@@ -74,38 +74,12 @@
 
 <br/>
 
-<img src="./assets/projects.svg" width="100%" alt="Featured projects"/>
-
-<!-- TODO: fill in both projects. Optional stack icons:
-<img src="https://skillicons.dev/icons?i=java,spring,postgres" height="32" alt="Java, Spring, PostgreSQL"/> -->
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<sub>PROJECT 01</sub>
-<h3>[Project name]</h3>
-<p>[One or two lines: the problem it solves and what you built.]</p>
-<p><code>[Tech]</code> <code>[Tech]</code> <code>[Tech]</code></p>
-<a href="https://github.com/TishanGamage/REPO_NAME_1"><b>View repository</b></a>
-</td>
-<td width="50%" valign="top">
-<sub>PROJECT 02</sub>
-<h3>[Project name]</h3>
-<p>[One or two lines: the problem it solves and what you built.]</p>
-<p><code>[Tech]</code> <code>[Tech]</code> <code>[Tech]</code></p>
-<a href="https://github.com/TishanGamage/REPO_NAME_2"><b>View repository</b></a>
-</td>
-</tr>
-</table>
-
-<br/>
-
 <img src="./assets/objectives.svg" width="100%" alt="Current objectives"/>
 
 | Mission | Objective | Status |
 | :-- | :-- | :-- |
-| **SCALE** | Build scalable backend services with Spring Boot | `ACTIVE` |
-| **DEPLOY** | Deepen Docker, Kubernetes and AWS skills | `ACTIVE` |
+| **SCALE** | Build scalable backend applications with Spring Boot | `ACTIVE` |
+| **DEPLOY** | Explore Docker, Kubernetes and AWS | `ACTIVE` |
 | **ARCHITECT** | Study system design and distributed patterns | `ACTIVE` |
 | **AUTOMATE** | Ship through reliable CI/CD pipelines | `ACTIVE` |
 
