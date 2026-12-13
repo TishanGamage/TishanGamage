@@ -35,27 +35,7 @@
 
 <img src="./assets/loadout.svg" width="100%" alt="Technical arsenal"/>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,maven,postman,git&theme=dark" height="44" alt="Java, Spring, JavaScript, TypeScript, React, Maven, Postman, Git"/>
-</div>
-
-| Slot | Loadout |
-| :-- | :-- |
-| **Languages** | `Java` `SQL` `JavaScript` `TypeScript` |
-| **Backend** | `Spring Boot` `Spring Framework` `REST APIs` |
-| **Frontend** | `React` `TypeScript` |
-| **Databases** | `Oracle Database` |
-| **ORM / Query** | `QueryDSL` |
-| **Build tools** | `Maven` |
-| **Testing** | `JUnit 4` `Spring Test` `MockMvc` |
-| **Database migration** | `Liquibase` |
-| **Reporting** | `JasperReports` |
-| **Business rules** | `Drools / KIE` |
-| **HTTP integration** | `RestTemplate` |
-| **Connection pooling** | `HikariCP` |
-| **Code quality** | `SonarQube` |
-| **API testing** | `Postman` |
-| **Version control** | `Git` |
+<img src="./assets/arsenal.svg" width="100%" alt="Technical arsenal: Java, SQL, JavaScript, TypeScript, Spring Boot, Spring Framework, REST APIs, React, Oracle Database, QueryDSL, Maven, JUnit 4, Spring Test, MockMvc, Liquibase, JasperReports, Drools / KIE, RestTemplate, HikariCP, SonarQube, Postman, Git"/>
 
 <br/>
 
@@ -67,8 +47,6 @@
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TishanGamage&layout=compact&langs_count=8&hide_border=true&bg_color=11151D&title_color=00E5FF&text_color=929BAA" width="40%" alt="Most used languages"/>
 
 <img src="https://streak-stats.demolab.com?user=TishanGamage&hide_border=true&background=11151D&ring=00E5FF&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00E5FF&sideLabels=929BAA&dates=929BAA&stroke=8B5CF6" width="98%" alt="GitHub contribution streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TishanGamage&bg_color=11151D&color=929BAA&line=00E5FF&point=FFFFFF&area=true&area_color=8B5CF6&title_color=FFFFFF&hide_border=true" width="98%" alt="GitHub contribution graph"/>
 
 </div>
 
